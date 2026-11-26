@@ -1,6 +1,6 @@
 title: "Chat Archive"
 emoji: "💬"
 category: code
-subcategory: "Archiving Tools"
+subcategory: "Apps"
 status: active
 stack: [Python, FastAPI, SQLAlchemy, Tauri, Rust]
